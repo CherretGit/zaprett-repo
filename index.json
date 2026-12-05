@@ -649,12 +649,12 @@
     {
       "id": "zapret-lib",
       "type": "lua_lib",
-      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json"
+      "manifest": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/zapret-lib.json"
     },
     {
       "id": "zapret-antidpi",
       "type": "lua_lib",
-      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json"
+      "manifest": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/zapret-antidpi.json"
     },
     {
       "id": "zapret-auto",
