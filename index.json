@@ -642,6 +642,11 @@
       "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lists/include/alt11_list_google.json"
     },
     {
+      "id": "list-aliucord",
+      "type": "list",
+      "manifest": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lists/include/list-aliucord.json"
+    },
+    {
       "id": "alt11_nfqws2_full",
       "type": "nfqws2",
       "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/alt11_nfqws2_full.json"
