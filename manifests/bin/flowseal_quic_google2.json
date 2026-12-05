@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "flowseal_quic_google2",
+  "name": "flowseal_quic_google2",
+  "version": "1.0.0",
+  "author": "flowseal",
+  "description": "Фейк из репозитория Flowseal (портировал HelloGames-ds)",
+  "dependencies": [],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/bin/flowseal_quic_google2.bin",
+    "sha256": "0a396c1cc4114927e543a708cb674cffcf8d88147df5f4871fd7d83d4a3fc1cd"
+  }
+}

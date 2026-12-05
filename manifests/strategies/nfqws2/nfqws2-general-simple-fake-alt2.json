@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nfqws2-general-simple-fake-alt2",
+  "name": "nfqws2-general-simple-fake-alt2",
+  "version": "1.0.0",
+  "author": "flowseal",
+  "description": "Порт стратегии из репозитория Flowseal (портировал HelloGames-ds)",
+  "dependencies": [
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/alt11_active_discord_udp.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/alt11_active_game_udp.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/quic_initial_www_google_com.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/stun2.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/alt11_tls_clienthello_www_google_com.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_tls_sferum.json"
+  ],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-simple-fake-alt2.txt",
+    "sha256": "138d8fed3b756a58ac7398b17fb53d51d2dc3e87fcb53d0b8e7aa704e6a2ac45"
+  }
+}

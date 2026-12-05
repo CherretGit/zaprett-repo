@@ -642,6 +642,11 @@
       "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lists/include/alt11_list_google.json"
     },
     {
+      "id": "list-aliucord",
+      "type": "list",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lists/include/list-aliucord.json"
+    },
+    {
       "id": "alt11_nfqws2_full",
       "type": "nfqws2",
       "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/alt11_nfqws2_full.json"
@@ -760,6 +765,186 @@
       "id": "nfqws2-udpall",
       "type": "nfqws2",
       "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-udpall.json"
+    },
+    {
+      "id": "nfqws2-general-alt",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt.json"
+    },
+    {
+      "id": "nfqws2-general-alt2",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt2.json"
+    },
+    {
+      "id": "nfqws2-general-alt3",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt3.json"
+    },
+    {
+      "id": "nfqws2-general-alt4",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt4.json"
+    },
+    {
+      "id": "nfqws2-general-alt5",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt5.json"
+    },
+    {
+      "id": "nfqws2-general-alt6",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt6.json"
+    },
+    {
+      "id": "nfqws2-general-alt7",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt7.json"
+    },
+    {
+      "id": "nfqws2-general-alt8",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt8.json"
+    },
+    {
+      "id": "nfqws2-general-alt9",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt9.json"
+    },
+    {
+      "id": "nfqws2-general-alt10",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt10.json"
+    },
+    {
+      "id": "nfqws2-general-alt11",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt11.json"
+    },
+    {
+      "id": "nfqws2-general-alt12",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt12.json"
+    },
+    {
+      "id": "nfqws2-general-alt13",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt13.json"
+    },
+    {
+      "id": "nfqws2-general-alt14",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-alt14.json"
+    },
+    {
+      "id": "nfqws2-general-exp",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-exp.json"
+    },
+    {
+      "id": "nfqws2-general-fake-tls-auto-alt",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-fake-tls-auto-alt.json"
+    },
+    {
+      "id": "nfqws2-general-fake-tls-auto-alt2",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-fake-tls-auto-alt2.json"
+    },
+    {
+      "id": "nfqws2-general-fake-tls-auto-alt3",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-fake-tls-auto-alt3.json"
+    },
+    {
+      "id": "nfqws2-general-fake-tls-auto-alt4",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-fake-tls-auto-alt4.json"
+    },
+    {
+      "id": "nfqws2-general-fake-tls-auto",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-fake-tls-auto.json"
+    },
+    {
+      "id": "nfqws2-general-simple-fake-alt",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-simple-fake-alt.json"
+    },
+    {
+      "id": "nfqws2-general-simple-fake-alt2",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-simple-fake-alt2.json"
+    },
+    {
+      "id": "nfqws2-general-simple-fake",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-simple-fake.json"
+    },
+    {
+      "id": "nfqws2-general",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general.json"
+    },
+    {
+      "id": "nfqws2-general-ws-fake",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-ws-fake.json"
+    },
+    {
+      "id": "nfqws2-general-ws-disorder",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-ws-disorder.json"
+    },
+    {
+      "id": "nfqws2-general-ws-disorder2",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-ws-disorder2.json"
+    },
+    {
+      "id": "nfqws2-general-gamefilter",
+      "type": "nfqws2",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/strategies/nfqws2/nfqws2-general-gamefilter.json"
+    },
+    {
+      "id": "flowseal_quic_google2",
+      "type": "bin",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_quic_google2.json"
+    },
+    {
+      "id": "flowseal_quic_google3",
+      "type": "bin",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_quic_google3.json"
+    },
+    {
+      "id": "flowseal_tls_google2",
+      "type": "bin",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_tls_google2.json"
+    },
+    {
+      "id": "flowseal_tls_google3",
+      "type": "bin",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_tls_google3.json"
+    },
+    {
+      "id": "flowseal_tls_sferum",
+      "type": "bin",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_tls_sferum.json"
+    },
+    {
+      "id": "wssize-compensate",
+      "type": "lua_lib",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-compensate.json"
+    },
+    {
+      "id": "wssize-retry",
+      "type": "lua_lib",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-retry.json"
+    },
+    {
+      "id": "quic-upgrade",
+      "type": "lua_lib",
+      "manifest": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/quic-upgrade.json"
     }
   ]
 }

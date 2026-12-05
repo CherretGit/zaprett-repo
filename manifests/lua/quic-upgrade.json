@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "quic-upgrade",
+  "name": "quic-upgrade",
+  "version": "1.0.0",
+  "author": "flowseal",
+  "description": "Lua-библиотека из репозитория Flowseal (портировал HelloGames-ds)",
+  "dependencies": [],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/quic-upgrade.lua",
+    "sha256": "3442b4a6a2cf17231750ea679a46f3f555a664f53b8fbf7d1b4cfb9b6d23c6b1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nfqws2-general-ws-disorder2",
+  "name": "nfqws2-general-ws-disorder2",
+  "version": "1.0.0",
+  "author": "flowseal",
+  "description": "Порт стратегии из репозитория Flowseal (портировал HelloGames-ds)",
+  "dependencies": [
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-compensate.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-retry.json"
+  ],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-ws-disorder2.txt",
+    "sha256": "8450b6a23cb5bf5cafb7bd140a6b8b902c8c731ff093bc2d5040ec0d53a9c82a"
+  }
+}

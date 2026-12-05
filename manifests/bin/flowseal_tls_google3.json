@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "flowseal_tls_google3",
+  "name": "flowseal_tls_google3",
+  "version": "1.0.0",
+  "author": "flowseal",
+  "description": "Фейк из репозитория Flowseal (портировал HelloGames-ds)",
+  "dependencies": [],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/bin/flowseal_tls_google3.bin",
+    "sha256": "05e92aa4d8648b0a9ed29cbab02cb9ac495cb84c07b321715207c13c80489cbc"
+  }
+}

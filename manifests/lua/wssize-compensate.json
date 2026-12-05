@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "wssize-compensate",
+  "name": "wssize-compensate",
+  "version": "1.0.0",
+  "author": "flowseal",
+  "description": "Lua-библиотека из репозитория Flowseal (портировал HelloGames-ds)",
+  "dependencies": [],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/wssize-compensate.lua",
+    "sha256": "1cefc77c0f06897db9710e07035d15611ad66fdcc9b5b734b50750b2191e3acf"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "list-aliucord",
+  "name": "list-aliucord",
+  "version": "1.0.0",
+  "author": "HelloGames-ds",
+  "description": "Список доменов Aliucord и плагинов (включая FakeDecor)",
+  "dependencies": [],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lists/include/list-aliucord.txt",
+    "sha256": "6d2fa9d0597b2f34a6ff058def3b3724e29bc62fe9276fc5def5c2041c26029d"
+  }
+}

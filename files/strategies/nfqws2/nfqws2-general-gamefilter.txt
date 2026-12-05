@@ -1,0 +1,3 @@
+--comment=GameFilter (port of zapret-discord-youtube 2.0.0, ports 1024-65535) --lua-init=@${lua_lib:zapret-lib} --lua-init=@${lua_lib:zapret-antidpi} --blob=tls_4pda:@${bin:tls_clienthello_4pda_to} --blob=ACTIVE_GAME:@${bin:alt11_active_game_udp}
+--comment=GameFilter TCP --filter-tcp=1024-65535 ${ipsets} --out-range=-n3 --payload=all --lua-desync=multisplit:pos=1:seqovl=568:seqovl_pattern=tls_4pda:payload=all --new
+--comment=GameFilter UDP --filter-udp=1024-65535 ${ipsets} --out-range=-n2 --payload=all --lua-desync=fake:blob=ACTIVE_GAME:repeats=12:payload=all --new

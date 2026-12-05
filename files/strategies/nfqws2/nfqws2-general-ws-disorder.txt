@@ -1,0 +1,2 @@
+--comment=YouTube WS ws-disorder (port of Flowseal/zapret-discord-youtube 2.0.0) --lua-init=@${lua_lib:zapret-lib} --lua-init=@${lua_lib:zapret-antidpi} --lua-init=@${lua_lib:wssize-compensate} --lua-init=@${lua_lib:wssize-retry} --lua-init=b_ipcache_hostname=true
+--comment=GooglevideoWS --filter-tcp=443 --hostlist-domains=googlevideo.com --payload=all --in-range=-s1 --lua-desync=wssize_first_retry --lua-desync=wssize_compensate --in-range=x --lua-desync=wssize:wsize=1:scale=1 --payload=tls_client_hello --lua-desync=multidisorder:pos=1,midsld-1:ip_id=zero --new
