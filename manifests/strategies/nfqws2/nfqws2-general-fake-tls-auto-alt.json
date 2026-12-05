@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "nfqws2-general-fake-tls-auto-alt",
+  "name": "nfqws2-general-fake-tls-auto-alt",
+  "version": "1.0.0",
+  "author": "HelloGames-ds",
+  "description": "Порт general (FAKE TLS AUTO ALT).bat из zapret-discord-youtube 2.0.0 на nfqws2",
+  "dependencies": [
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/alt11_active_discord_udp.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/alt11_active_game_udp.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/quic_initial_www_google_com.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_quic_google2.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_quic_google3.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_tls_sferum.json"
+  ],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-fake-tls-auto-alt.txt",
+    "sha256": "998e22cb456787d1dd86a80f5f47a19c217f1c8a4558aa678716ad0436a6340a"
+  }
+}

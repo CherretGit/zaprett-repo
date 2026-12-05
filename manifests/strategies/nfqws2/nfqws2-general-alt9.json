@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "nfqws2-general-alt9",
+  "name": "nfqws2-general-alt9",
+  "version": "1.0.0",
+  "author": "HelloGames-ds",
+  "description": "Порт general (ALT9).bat из zapret-discord-youtube 2.0.0 на nfqws2",
+  "dependencies": [
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/alt11_active_discord_udp.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/alt11_active_game_udp.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/quic_initial_www_google_com.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_quic_google2.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/flowseal_quic_google3.json"
+  ],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-alt9.txt",
+    "sha256": "f5dcef469d31ec972b43017c4bac2cf95891fb7b14be2a037352e94060aeaef2"
+  }
+}

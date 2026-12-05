@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nfqws2-general-ws-disorder2",
+  "name": "nfqws2-general-ws-disorder2",
+  "version": "1.0.0",
+  "author": "HelloGames-ds",
+  "description": "Порт YouTube WS (ws-disorder2) из zapret-discord-youtube 2.0.0 на nfqws2",
+  "dependencies": [
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-compensate.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-retry.json"
+  ],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-ws-disorder2.txt",
+    "sha256": "530ce6b1c631803192f531c9d754d29c2e13d88fba5cbf42a02b0d8ab02d2c06"
+  }
+}

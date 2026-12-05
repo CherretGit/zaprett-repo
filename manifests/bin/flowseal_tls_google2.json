@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "flowseal_tls_google2",
+  "name": "flowseal_tls_google2",
+  "version": "1.0.0",
+  "author": "HelloGames-ds",
+  "description": "Binary artifact: tls_clienthello_www_google_com_2.bin (zapret-discord-youtube 2.0.0)",
+  "dependencies": [],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/bin/flowseal_tls_google2.bin",
+    "sha256": "b307219d4729ca5b2a7de8b905fb896356b29d86163dd6eef06a4c0ea269cf55"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "id": "nfqws2-general-ws-fake",
+  "name": "nfqws2-general-ws-fake",
+  "version": "1.0.0",
+  "author": "HelloGames-ds",
+  "description": "Порт YouTube WS (ws-fake) из zapret-discord-youtube 2.0.0 на nfqws2",
+  "dependencies": [
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-compensate.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-retry.json"
+  ],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-ws-fake.txt",
+    "sha256": "0f27cfab8632e5e0ae9c28bb4ca1725f181fd813cfc06f716159e0e89c2743b3"
+  }
+}

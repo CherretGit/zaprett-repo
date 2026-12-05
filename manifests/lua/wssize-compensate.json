@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "wssize-compensate",
+  "name": "wssize-compensate",
+  "version": "1.0.0",
+  "author": "HelloGames-ds",
+  "description": "Lua-библиотека nfqws2: wssize-compensate.lua (zapret-discord-youtube 2.0.0)",
+  "dependencies": [],
+  "artifact": {
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/wssize-compensate.lua",
+    "sha256": "c35f447284eca0c3f17ac8520e004ef88230a74be3863e5dd6ece2d9a8e7b02a"
+  }
+}
