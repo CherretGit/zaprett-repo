@@ -8,6 +8,6 @@
   "dependencies": [],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/wssize-compensate.lua",
-    "sha256": "c35f447284eca0c3f17ac8520e004ef88230a74be3863e5dd6ece2d9a8e7b02a"
+    "sha256": "1cefc77c0f06897db9710e07035d15611ad66fdcc9b5b734b50750b2191e3acf"
   }
 }
