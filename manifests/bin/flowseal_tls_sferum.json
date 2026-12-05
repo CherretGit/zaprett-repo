@@ -7,7 +7,7 @@
   "description": "Фейк из репозитория Flowseal (портировал HelloGames-ds)",
   "dependencies": [],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/files/bin/flowseal_tls_sferum.bin",
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/bin/flowseal_tls_sferum.bin",
     "sha256": "e6dd8d724eecc6a7340bf64e2ebec81c60bc4e078c6f702b4b6ba9bf184180ad"
   }
 }

@@ -7,7 +7,7 @@
   "description": "Lua-библиотека из репозитория Flowseal (портировал HelloGames-ds)",
   "dependencies": [],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/files/lua/wssize-retry.lua",
+    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/wssize-retry.lua",
     "sha256": "e7741078ea28d4100c0ccf1c2e308a740ceb2c35494001a810179f8a27926200"
   }
 }
