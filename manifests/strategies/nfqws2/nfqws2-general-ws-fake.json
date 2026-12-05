@@ -6,13 +6,13 @@
   "author": "HelloGames-ds",
   "description": "Порт YouTube WS (ws-fake) из репозитория Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube) на nfqws2",
   "dependencies": [
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-compensate.json",
-    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/wssize-retry.json"
+    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/zapret-lib.json",
+    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/zapret-antidpi.json",
+    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/wssize-compensate.json",
+    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/wssize-retry.json"
   ],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-ws-fake.txt",
+    "url": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/files/strategies/nfqws2/nfqws2-general-ws-fake.txt",
     "sha256": "803e3296f5f1f52a0cffbe2df44a7b2f8372dc03cc42df1a8839ba57e4b0e7ad"
   }
 }

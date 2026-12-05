@@ -7,7 +7,7 @@
   "description": "Binary artifact: tls_clienthello_www_google_com_3.bin (из Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube))",
   "dependencies": [],
   "artifact": {
-    "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/bin/flowseal_tls_google3.bin",
+    "url": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/files/bin/flowseal_tls_google3.bin",
     "sha256": "05e92aa4d8648b0a9ed29cbab02cb9ac495cb84c07b321715207c13c80489cbc"
   }
 }
