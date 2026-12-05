@@ -13,10 +13,11 @@
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/quic_initial_www_google_com.json",
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/bin/active_discord_udp.json",
     "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/bin/flowseal_tls_google2.json",
-    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/bin/flowseal_tls_sferum.json"
+    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/bin/flowseal_tls_sferum.json",
+    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/quic-upgrade.json"
   ],
   "artifact": {
     "url": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/files/strategies/nfqws2/nfqws2-general-fake-tls-auto-alt3.txt",
-    "sha256": "ba2080d873a099cd84abd38046e1440e93706bb9f71c36368e53e90ae4b59d27"
+    "sha256": "ddb57fc8149342303130409f4693d3398d470b330ae4c893743edc7cf5a04b9c"
   }
 }

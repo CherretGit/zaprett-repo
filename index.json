@@ -935,6 +935,11 @@
       "id": "wssize-retry",
       "type": "lua_lib",
       "manifest": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/wssize-retry.json"
+    },
+    {
+      "id": "quic-upgrade",
+      "type": "lua_lib",
+      "manifest": "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/quic-upgrade.json"
     }
   ]
 }
