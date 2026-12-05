@@ -4,7 +4,7 @@
   "name": "nfqws2-general-fake-tls-auto",
   "version": "1.0.0",
   "author": "HelloGames-ds",
-  "description": "Порт general (FAKE TLS AUTO).bat из zapret-discord-youtube 2.0.0 на nfqws2",
+  "description": "Порт general (FAKE TLS AUTO).bat из репозитория Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube) на nfqws2",
   "dependencies": [
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
@@ -17,6 +17,6 @@
   ],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-fake-tls-auto.txt",
-    "sha256": "c0a0b075dd898843f38e4672a06b1904340d80b5b922fb2530057b1bebad0134"
+    "sha256": "b5d48c252264486e0c9cfd5fe1556492df91bd6db71b35dedabf737acb191a0e"
   }
 }

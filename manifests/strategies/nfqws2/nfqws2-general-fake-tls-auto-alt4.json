@@ -4,7 +4,7 @@
   "name": "nfqws2-general-fake-tls-auto-alt4",
   "version": "1.0.0",
   "author": "HelloGames-ds",
-  "description": "Порт general (FAKE TLS AUTO ALT4).bat из zapret-discord-youtube 2.0.0 на nfqws2",
+  "description": "Порт general (FAKE TLS AUTO ALT4).bat из репозитория Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube) на nfqws2",
   "dependencies": [
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
@@ -19,6 +19,6 @@
   ],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-fake-tls-auto-alt4.txt",
-    "sha256": "4b1d8451a9da7c2b5767b6b3eeed3cd0abeeb80daa110802602a6890d69bdce6"
+    "sha256": "29af34c02bcf891df85b19ccdfad2e3570e108b40e8953e79835777f533f301f"
   }
 }

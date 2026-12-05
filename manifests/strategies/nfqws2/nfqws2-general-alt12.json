@@ -4,7 +4,7 @@
   "name": "nfqws2-general-alt12",
   "version": "1.0.0",
   "author": "HelloGames-ds",
-  "description": "Порт general (ALT12).bat из zapret-discord-youtube 2.0.0 на nfqws2",
+  "description": "Порт general (ALT12).bat из репозитория Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube) на nfqws2",
   "dependencies": [
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
@@ -17,6 +17,6 @@
   ],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general-alt12.txt",
-    "sha256": "ba40b5bf8664f1d1f0cd7f624ed9f828f398f4655afcdd87e4b842edf8273b6f"
+    "sha256": "874c9009f4d65dca31605a083f6e3275289c4c4c93a96a88986247d401d8ddab"
   }
 }

@@ -4,7 +4,7 @@
   "name": "nfqws2-general",
   "version": "1.0.0",
   "author": "HelloGames-ds",
-  "description": "Порт general.bat из zapret-discord-youtube 2.0.0 на nfqws2",
+  "description": "Порт general.bat из репозитория Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube) на nfqws2",
   "dependencies": [
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
@@ -16,6 +16,6 @@
   ],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/strategies/nfqws2/nfqws2-general.txt",
-    "sha256": "28484c4ddb9397dec09f46d4912ce6366b14779e453e9fe5bc3b5853606c91a1"
+    "sha256": "cc2e84d271ef4dc4fbd45070122217030127c1df2594f8084ed2d7e7e972a1ac"
   }
 }

@@ -4,7 +4,7 @@
   "name": "flowseal_tls_google3",
   "version": "1.0.0",
   "author": "HelloGames-ds",
-  "description": "Binary artifact: tls_clienthello_www_google_com_3.bin (zapret-discord-youtube 2.0.0)",
+  "description": "Binary artifact: tls_clienthello_www_google_com_3.bin (из Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube))",
   "dependencies": [],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/bin/flowseal_tls_google3.bin",

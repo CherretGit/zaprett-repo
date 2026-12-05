@@ -4,7 +4,7 @@
   "name": "wssize-retry",
   "version": "1.0.0",
   "author": "HelloGames-ds",
-  "description": "Lua-библиотека nfqws2: wssize-retry.lua (zapret-discord-youtube 2.0.0)",
+  "description": "Lua-библиотека nfqws2: wssize-retry.lua (из Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube))",
   "dependencies": [],
   "artifact": {
     "url": "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/files/lua/wssize-retry.lua",
