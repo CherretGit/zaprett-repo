@@ -6,8 +6,8 @@
   "author": "HelloGames-ds",
   "description": "Порт YouTube WS (ws-disorder) из репозитория Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube) на nfqws2",
   "dependencies": [
-    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/zapret-lib.json",
-    "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/zapret-antidpi.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
+    "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
     "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/wssize-compensate.json",
     "https://raw.githubusercontent.com/HelloGames-ds/zaprett-repo/refs/heads/port-nfqws2-general/manifests/lua/wssize-retry.json"
   ],
