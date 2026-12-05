@@ -3,8 +3,8 @@
   "id": "nfqws2-general-ws-disorder",
   "name": "nfqws2-general-ws-disorder",
   "version": "1.0.0",
-  "author": "HelloGames-ds",
-  "description": "Порт YouTube WS (ws-disorder) из репозитория Flowseal/zapret-discord-youtube (https://github.com/Flowseal/zapret-discord-youtube) на nfqws2",
+  "author": "flowseal",
+  "description": "Порт стратегии из репозитория Flowseal (портировал HelloGames-ds)",
   "dependencies": [
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-lib.json",
     "https://raw.githubusercontent.com/CherretGit/zaprett-repo/refs/heads/main/manifests/lua/zapret-antidpi.json",
